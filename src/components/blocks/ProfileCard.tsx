@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Globe, Code, Mail, Phone } from "lucide-react"
 import { springPresets, staggerContainer, useReducedMotion } from "@/lib/animations"
+import { asset } from "@/lib/config"
 import Image from "next/image"
 
 const socialLinks = [
@@ -56,7 +57,7 @@ export function ProfileCard() {
         <div className="overflow-hidden rounded-[22px]">
           <div className="relative w-full aspect-[4/5] overflow-hidden rounded-t-[22px]">
             <Image
-              src="/sid_img.jpg"
+              src={asset("/sid_img.jpg")}
               alt="Siddhant Jhaveri"
               fill
               className="object-cover object-top rounded-t-[22px]"
@@ -160,7 +161,7 @@ export function ProfileCard() {
       >
         <div className="relative w-full aspect-[4/5] overflow-hidden rounded-t-[22px]">
           <Image
-            src="/sid_img.jpg"
+            src={asset("/sid_img.jpg")}
             alt="Siddhant Jhaveri"
             fill
             className="object-cover object-top rounded-t-[22px]"

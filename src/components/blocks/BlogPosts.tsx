@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Calendar, Clock } from "lucide-react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import { asset } from "@/lib/config";
 import { blogPosts } from "@/data/blog";
 import { springPresets, useReducedMotion } from "@/lib/animations";
 
@@ -47,7 +48,7 @@ export default function BlogPosts({ limit = 5 }: BlogPostsProps) {
                 transition={springPresets.slow}
               >
                 <Image
-                  src={post.image}
+                  src={asset(post.image)}
                   alt={post.title}
                   fill
                   className="object-cover"

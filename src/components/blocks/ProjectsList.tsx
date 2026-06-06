@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import { asset } from "@/lib/config";
 import { projects } from "@/data/projects";
 import { springPresets, useReducedMotion } from "@/lib/animations";
 
@@ -43,7 +44,7 @@ export default function ProjectsList({ limit = 7 }: ProjectsListProps) {
           >
             <div className="relative size-14 shrink-0 overflow-hidden rounded-lg sm:size-16">
               <Image
-                src={project.image}
+                src={asset(project.image)}
                 alt={project.title}
                 fill
                 className="object-cover transition-transform duration-300 group-hover:scale-105"
