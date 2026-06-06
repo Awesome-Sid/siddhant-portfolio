@@ -1,0 +1,16 @@
+export const tools = [
+  { id: "tool-1", name: "Python", description: "Primary Programming Language", href: "#" },
+  { id: "tool-2", name: "Playwright", description: "UI Test Automation", href: "#" },
+  { id: "tool-3", name: "PyTest", description: "Testing Framework", href: "#" },
+  { id: "tool-4", name: "Selenium", description: "Web Automation", href: "#" },
+  { id: "tool-5", name: "Docker", description: "Containerization", href: "#" },
+  { id: "tool-6", name: "Jenkins", description: "CI/CD Pipeline", href: "#" },
+  { id: "tool-7", name: "Kubernetes", description: "Orchestration", href: "#" },
+  { id: "tool-8", name: "SQL", description: "Database Querying", href: "#" },
+  { id: "tool-9", name: "Flask", description: "API & Mock Services", href: "#" },
+  { id: "tool-10", name: "Locust", description: "Performance Testing", href: "#" },
+  { id: "tool-11", name: "Gherkin/BDD", description: "Behavior-Driven Development", href: "#" },
+  { id: "tool-12", name: "Postman", description: "API Testing", href: "#" },
+  { id: "tool-13", name: "Git", description: "Version Control", href: "#" },
+  { id: "tool-14", name: "JIRA", description: "Issue Tracking & Agile", href: "#" },
+];
